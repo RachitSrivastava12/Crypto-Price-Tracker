@@ -2,6 +2,7 @@ const axios = require('axios');
 
 // Function to fetch crypto prices
 async function getCryptoPrices(cryptos = ['bitcoin', 'ethereum', 'dogecoin']) {
+  const response = 100;
   const url = `https://api.coingecko.com/api/v3/simple/price?ids=${cryptos.join(',')}&vs_currencies=usd`;
   try {
     const response = await axios.get(url);
